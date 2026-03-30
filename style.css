@@ -1,0 +1,135 @@
+/* ENTERPRISE DESIGN SYSTEM (Encapsulated)
+  High-contrast, professional UI focusing on typography and strategic blur effects 
+  to tease the premium application underneath.
+*/
+#cirrus-landing-wrapper {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent-primary: #0284c7; /* Trust Blue */
+  --accent-hover: #0369a1;
+  --border-subtle: #e2e8f0;
+  --border-focus: #bae6fd;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  line-height: 1.6;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-md);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Theme */
+#cirrus-landing-wrapper.dark-mode {
+  --bg-page: #020617;
+  --bg-surface: #0f172a;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #1e293b;
+  --border-focus: #38bdf8;
+  --accent-primary: #38bdf8;
+  --accent-hover: #7dd3fc;
+}
+
+/* Typography */
+#cirrus-landing-wrapper h1, #cirrus-landing-wrapper h2, #cirrus-landing-wrapper h3 {
+  letter-spacing: -0.025em; font-weight: 700; color: var(--text-primary); margin-top: 0;
+}
+#cirrus-landing-wrapper .text-accent { color: var(--accent-primary); }
+
+/* Header */
+#cirrus-landing-wrapper header.cirrus-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1.25rem 3rem; background-color: var(--bg-surface); border-bottom: 1px solid var(--border-subtle);
+}
+#cirrus-landing-wrapper .brand-name { font-weight: 700; font-size: 1.25rem; }
+#cirrus-landing-wrapper .cloud-icon { width: 28px; height: 28px; color: var(--accent-primary); margin-right: 0.5rem; vertical-align: middle;}
+
+/* Buttons */
+#cirrus-landing-wrapper button { cursor: pointer; font-family: inherit; transition: all 0.2s ease; border: none; }
+#cirrus-landing-wrapper .btn-primary {
+  background-color: var(--accent-primary); color: #fff; padding: 1rem 2rem;
+  border-radius: var(--radius-md); font-weight: 600; font-size: 1rem; box-shadow: var(--shadow-sm); width: 100%;
+}
+#cirrus-landing-wrapper .btn-primary:hover { background-color: var(--accent-hover); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+#cirrus-landing-wrapper .btn-ghost { background: transparent; color: var(--text-secondary); padding: 0.5rem; border-radius: var(--radius-md); }
+#cirrus-landing-wrapper .btn-ghost:hover { background-color: var(--border-subtle); color: var(--text-primary); }
+
+/* Sections */
+#cirrus-landing-wrapper section { padding: 5rem 3rem; }
+#cirrus-landing-wrapper .hero-section { background-color: var(--bg-surface); text-align: center; border-bottom: 1px solid var(--border-subtle); }
+#cirrus-landing-wrapper .hero-content { max-width: 800px; margin: 0 auto 4rem; }
+#cirrus-landing-wrapper .hero-content h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1.5rem; }
+#cirrus-landing-wrapper .hero-content .subtitle { font-size: 1.25rem; color: var(--text-secondary); margin-bottom: 2.5rem; }
+#cirrus-landing-wrapper .hero-content .btn-primary { width: auto; font-size: 1.125rem; }
+
+/* Data Grid / Animation Targets */
+#cirrus-landing-wrapper .data-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: 900px; margin: 0 auto; }
+#cirrus-landing-wrapper .data-card { padding: 2rem; background-color: var(--bg-page); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); text-align: center;}
+#cirrus-landing-wrapper .data-stat { font-size: 3rem; font-weight: 800; color: var(--accent-primary); line-height: 1; margin-bottom: 0.5rem; }
+#cirrus-landing-wrapper .data-stat::after { content: '+'; font-size: 2rem; vertical-align: super; }
+#cirrus-landing-wrapper .data-label { font-size: 0.875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); }
+
+/* Feature / Teaser Section */
+#cirrus-landing-wrapper .section-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+#cirrus-landing-wrapper .benefit-list { list-style: none; padding: 0; margin: 2rem 0; }
+#cirrus-landing-wrapper .benefit-list li { margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: var(--text-secondary); }
+#cirrus-landing-wrapper .benefit-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent-primary); font-weight: bold; }
+#cirrus-landing-wrapper .callout { padding: 1rem; background-color: rgba(2, 132, 199, 0.1); border-left: 4px solid var(--accent-primary); font-weight: 500; color: var(--accent-primary); }
+
+/* The UI Teaser Mockup */
+#cirrus-landing-wrapper .ui-teaser { 
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); 
+  position: relative; height: 350px;
+}
+#cirrus-landing-wrapper .teaser-header { background: var(--bg-page); padding: 1rem; font-weight: 600; border-bottom: 1px solid var(--border-subtle); font-size: 0.875rem; }
+#cirrus-landing-wrapper .teaser-body { padding: 2rem; position: relative; height: 100%; }
+#cirrus-landing-wrapper .mock-question { margin-bottom: 2rem; }
+#cirrus-landing-wrapper .mock-text { height: 12px; background: var(--border-subtle); border-radius: 6px; width: 90%; margin-bottom: 1rem; }
+#cirrus-landing-wrapper .mock-options { display: flex; align-items: center; gap: 0.5rem; }
+#cirrus-landing-wrapper .mock-dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--border-subtle); }
+#cirrus-landing-wrapper .mock-line { height: 8px; background: var(--border-subtle); border-radius: 4px; width: 40%; }
+#cirrus-landing-wrapper .blur-overlay { 
+  position: absolute; bottom: 0; left: 0; width: 100%; height: 80%; 
+  background: linear-gradient(to top, var(--bg-surface) 40%, transparent);
+  backdrop-filter: blur(4px); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 3rem;
+}
+#cirrus-landing-wrapper .locked-content { text-align: center; color: var(--text-primary); }
+#cirrus-landing-wrapper .locked-content h4 { margin-top: 1rem; font-size: 1.125rem; }
+
+/* Blueprint Stack Grid */
+#cirrus-landing-wrapper .blueprint-section { background-color: var(--bg-surface); }
+#cirrus-landing-wrapper .section-header { text-align: center; max-width: 600px; margin: 0 auto 3rem; }
+#cirrus-landing-wrapper .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+#cirrus-landing-wrapper .stack-card { padding: 2rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background-color: var(--bg-page); }
+#cirrus-landing-wrapper .stack-card h3 { color: var(--accent-primary); font-size: 1.25rem; margin-bottom: 1rem; }
+
+/* Lead Gen CTA Box */
+#cirrus-landing-wrapper .cta-section { background-color: var(--bg-page); }
+#cirrus-landing-wrapper .cta-box { max-width: 700px; margin: 0 auto; text-align: center; background-color: var(--bg-surface); padding: 4rem 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 1px solid var(--border-subtle); }
+#cirrus-landing-wrapper .input-group { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+#cirrus-landing-wrapper .lead-form input { flex: 1; padding: 1rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background-color: var(--bg-page); color: var(--text-primary); font-size: 1rem; width: 100%; box-sizing: border-box; }
+#cirrus-landing-wrapper .lead-form input:focus { outline: none; border-color: var(--accent-primary); }
+#cirrus-landing-wrapper .form-message { margin-top: 1.5rem; font-weight: 500; }
+
+/* Footer */
+#cirrus-landing-wrapper .cirrus-footer { background-color: var(--bg-surface); padding: 2rem 3rem; border-top: 1px solid var(--border-subtle); font-size: 0.875rem; color: var(--text-secondary); }
+#cirrus-landing-wrapper .footer-content { display: flex; justify-content: space-between; align-items: center; }
+#cirrus-landing-wrapper .cloud-icon-small { width: 16px; height: 16px; vertical-align: middle; margin-left: 0.25rem; }
+#cirrus-landing-wrapper .footer-links a { color: var(--text-secondary); text-decoration: none; margin-left: 1rem; }
+
+@media (max-width: 768px) {
+  #cirrus-landing-wrapper .hero-content h1 { font-size: 2.5rem; }
+  #cirrus-landing-wrapper .data-grid, #cirrus-landing-wrapper .section-layout, #cirrus-landing-wrapper .input-group { grid-template-columns: 1fr; }
+  #cirrus-landing-wrapper section { padding: 3rem 1.5rem; }
+  #cirrus-landing-wrapper .footer-content { flex-direction: column; gap: 1rem; }
+}

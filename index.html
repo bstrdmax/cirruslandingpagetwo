@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cirrus Automations | Enterprise Omnipresence Engine</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div id="cirrus-landing-wrapper">
+    
+    <header class="cirrus-header">
+      <div class="logo-container">
+        <svg class="cloud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17.5 19c2.76 0 5-2.24 5-5s-2.24-5-5-5a5.5 5.5 0 0 0-10.5-2A5 5 0 0 0 5 17h12.5Z"></path>
+        </svg>
+        <span class="brand-name">Cirrus Automations</span>
+      </div>
+      <button id="theme-toggle" class="btn-ghost" aria-label="Toggle Dark Mode">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+    </header>
+
+    <main class="cirrus-main">
+      
+      <section class="hero-section">
+        <div class="hero-content">
+          <h1>Scale Your Output. <br><span class="text-accent">Maintain Your Headcount.</span></h1>
+          <p class="subtitle">Transform one 30-minute video into 10 high-impact viral clips while you sleep. Stop the manual clipping grind and let AI handle the heavy lifting.</p>
+          <button class="btn-primary" onclick="document.getElementById('freemium-signup').scrollIntoView({behavior: 'smooth'})">
+            Unlock the Free Blueprint & Audit
+          </button>
+        </div>
+        
+        <div class="data-grid">
+          <div class="data-card">
+            <div class="data-stat" data-target="10">0</div>
+            <div class="data-label">Viral Clips per Video</div>
+          </div>
+          <div class="data-card">
+            <div class="data-stat" data-target="41">0</div>
+            <div class="data-label">% Time Saved Weekly</div>
+          </div>
+          <div class="data-card">
+            <div class="data-stat" data-target="100">0</div>
+            <div class="data-label">% Automated</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section">
+        <div class="section-layout">
+          <div class="section-text">
+            <h2>Phase 1: The Cirrus Launchpad Audit</h2>
+            <p>Not every process is ready for AI. Before you build, you need to know if your internal data and logic can support automation.</p>
+            <ul class="benefit-list">
+              <li><strong>2-Minute Diagnostic:</strong> A proprietary 10-point health check of your current workflows.</li>
+              <li><strong>Readiness Scoring:</strong> Get a 0-100 metric determining your "Go/No-Go" status.</li>
+              <li><strong>Risk Mitigation:</strong> Prevent building automations on top of broken, undocumented processes.</li>
+            </ul>
+            <p class="callout">Available instantly inside your free membership portal.</p>
+          </div>
+          
+          <div class="ui-teaser">
+            <div class="teaser-header">Enterprise Readiness Audit</div>
+            <div class="teaser-body">
+              <div class="mock-question">
+                <div class="mock-text"></div>
+                <div class="mock-options"><div class="mock-dot"></div><div class="mock-line"></div></div>
+              </div>
+              <div class="mock-question">
+                <div class="mock-text" style="width: 70%;"></div>
+                <div class="mock-options"><div class="mock-dot"></div><div class="mock-line"></div></div>
+              </div>
+              <div class="blur-overlay">
+                <div class="locked-content">
+                  <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-primary)" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  <h4>Unlock to Calculate Your Score</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="blueprint-section">
+        <div class="section-header">
+          <h2>Phase 2: The Omnipresence Engine</h2>
+          <p>Once your process clears the audit, deploy our exact architecture.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>1. Distribution Center</h3>
+            <p><strong>Airtable:</strong> A centralized command center that stores your raw footage and organizes social fragments by status.</p>
+          </div>
+          <div class="stack-card">
+            <h3>2. Viral Strategist</h3>
+            <p><strong>Gemini 1.5 Pro:</strong> A custom AI agent that drafts platform-specific captions with semantic reasoning to find the "gold" in transcripts.</p>
+          </div>
+          <div class="stack-card">
+            <h3>3. Nervous System</h3>
+            <p><strong>Make.com:</strong> A plug-and-play .json automation connecting your clipping API (OpusClip/Munch) to Gemini for a 10-day queue.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="freemium-signup">
+        <div class="cta-box">
+          <h2>Claim Your Freemium Access</h2>
+          <p>Register below to instantly unlock the <strong>Launchpad Audit</strong>, download the <strong>Omnipresence Engine Make.com Blueprint</strong>, and receive our bi-monthly automation insights.</p>
+          
+          <form id="lead-gen-form" class="lead-form">
+            <div class="input-group">
+              <input type="text" id="lead-name" placeholder="Full Name" required />
+              <input type="email" id="lead-email" placeholder="Corporate Email Address" required />
+            </div>
+            <button type="submit" class="btn-primary" id="submit-btn">Create Free Account & Access Tools</button>
+          </form>
+          <div id="form-message" class="form-message"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="cirrus-footer">
+      <div class="footer-content">
+        <span class="footer-brand">
+          Powered by Cirrus Automations 
+          <svg class="cloud-icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17.5 19c2.76 0 5-2.24 5-5s-2.24-5-5-5a5.5 5.5 0 0 0-10.5-2A5 5 0 0 0 5 17h12.5Z"></path>
+          </svg>
+        </span>
+        <span class="footer-links">
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </span>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
